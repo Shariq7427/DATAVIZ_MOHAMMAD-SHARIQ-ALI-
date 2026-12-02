@@ -43,5 +43,7 @@ The app opens at http://localhost:8501. Press `Ctrl + C` in the terminal to stop
 
 Live app: http://localhost:8501/
 
+- **Week 9 Dashboard:** [Open Week 9](https://lj2du5nbrjqr2spuxjfntp.streamlit.app/)
+
 ## Author
 Mohammad Shariq Ali
