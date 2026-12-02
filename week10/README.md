@@ -71,6 +71,10 @@ Open the application:
 
 http://localhost:8501
 
+## Live Dashboard
+
+[Open CO2 Emissions Explorer](https://yp52cpygavmapprga894oyo.streamlit.app/)
+
 ## Dashboard Components
 
 1. Region Filter
